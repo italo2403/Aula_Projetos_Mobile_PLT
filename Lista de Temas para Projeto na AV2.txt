@@ -1,0 +1,26 @@
+Lista de Temas para Projeto na AV2
+
+1- App de controle de tarefas escolares
+Cadastro de atividades, prazo de entrega, prioridade e status.
+2- App de agenda de consultas
+Marcação de consultas, horários, especialidades e histórico.
+3- App de controle financeiro pessoal
+Entradas, saídas, categorias de gasto e saldo mensal.
+4- App de receitas culinárias
+Cadastro de receitas, ingredientes, modo de preparo e favoritos.
+5- App de biblioteca virtual
+Cadastro de livros, autores, empréstimos e devoluções.
+6- App de gerenciamento de turmas
+Cadastro de alunos, turmas, notas, faltas e observações.
+7- App de lista de compras inteligente
+Produtos, categorias, quantidade, preço estimado e itens comprados.
+8- App de acompanhamento fitness
+Treinos, metas, evolução corporal, água ingerida e rotina diária.
+9- App de adoção de animais
+Cadastro de pets, perfil do animal, interesse de adoção e contato.
+10- App de organização de eventos
+Criar eventos, convidados, local, horário e confirmação de presença.
+11- App de denúncias urbanas
+Registro de problemas da cidade, foto, localização e andamento.
+12- App de estudos com flashcards
+Cadastro de perguntas, respostas, matérias e revisão.
